@@ -7,7 +7,7 @@ def mul(n1,n2):
 def div(n1,n2):
     try:
         return n1/n2
-    except zerodivisionError:
+    except ZeroDivisionError:
         return "ERROR:DIVISION BY ZERO IS NOT ALLOWED"
 print("PLEASE SELECT OPERATION -\n"
       "1.ADDITION\n"
