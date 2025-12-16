@@ -4,5 +4,5 @@ Topics covered:
 -Conditional Statements
 -Loops
 -Functions
--File Handling
+-File Handling.
 
